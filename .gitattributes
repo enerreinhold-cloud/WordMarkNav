@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.ps1 text eol=lf
+# Preserve original v2.3 sources, manifests and release guide byte for byte.
+*.cs -text diff=csharp whitespace=cr-at-eol
+*.manifest -text whitespace=cr-at-eol
+/docs/使用说明.txt -text whitespace=cr-at-eol
+*.docx binary
+*.png binary
